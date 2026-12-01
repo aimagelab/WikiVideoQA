@@ -1,0 +1,9 @@
+{
+  "catalog": "/path/to/runtime/retrieval_profiles.json",
+  "profile": "kb_200k_qwen3vl8B_lora_lr1e-5_epoch1_native",
+  "videos": "/path/to/videos",
+  "training_positives": "/path/to/extracted-bundle/wikivideoqa-training-inputs",
+  "generation_python": "/path/to/vllm-environment/bin/python",
+  "formatter_python": null,
+  "generator_weights": null
+}

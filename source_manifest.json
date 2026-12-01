@@ -1,0 +1,109 @@
+{
+  "backends/generation/configs/inference/templates/qwen35-9b.jinja": {
+    "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "source": "kbvideoqa/configs/mllm_baselines/templates/qwen35-9b.jinja"
+  },
+  "backends/generation/requirements-mllm-vllm-lock.txt": {
+    "sha256": "12069030f3a2b221aa04077fc2f409d7de2ced8651602ec059dc712723c331d8",
+    "source": "kbvideoqa/requirements-mllm-vllm-lock.txt"
+  },
+  "backends/generation/scripts/inference_backend.py": {
+    "release_sha256": "20a9e8ab421e9db23b4452b9d70fa72688999989b300098c4859368658f0be18",
+    "sha256": "fcd07a980106adcc862fa1fbc1154583183ab82a72457bc571620da486dec44d",
+    "source": "kbvideoqa/scripts/mllm_baselines.py"
+  },
+  "backends/generation/scripts/retrieval_context_policy.py": {
+    "release_sha256": "5beb847246465e6cbb6ba55eb563d681fe2c87e3ec75a0ec8f9eaa8e18054190",
+    "sha256": "f8379dc82e591f026bd3c944bbbd243de8bc2cc574d73cf5a36a0ed9b1c54e98",
+    "source": "kbvideoqa/scripts/retrieval_context_policy.py"
+  },
+  "backends/generation/scripts/retrieval_multimodal_budget.py": {
+    "release_sha256": "4b9b1a9740ad307e2c76a2adcc47e91c29d8f7e90f3334dbde93928c9ace7c2f",
+    "sha256": "bdc9a5251a363c287fec50a8308bef636067b1c633aa39ee587a041d98d10ac2",
+    "source": "kbvideoqa/scripts/retrieval_multimodal_budget.py"
+  },
+  "src/article_formatting.py": {
+    "release_sha256": "a75bb3d15dd748fab9ccf259490c80ccd9413288bdc5d33f1f140befaede89f2",
+    "source": "Article formatter shared by the inference CLI and context export"
+  },
+  "src/native_lora_encoder.py": {
+    "sha256": "eb288ec8a6703ffcacb9a2c5a902377f7dc64e034f52e3ab34d2d06b147ab62e",
+    "source": "frozen:accepted_qa_lora8b_lr1e5_qwen35_9b_seed42/launch_20261105_102601_UTC/runtime/src/native_lora_encoder.py"
+  },
+  "src/retrieval_kb.py": {
+    "release_sha256": "6c9d33289e347299e570511b463e349c20c51f6a06f743e83e632c68681c7a8d",
+    "sha256": "8d0e0907a4dcf74f7d8392818ca047c1a4c107a60724991d1d3f885597d848c1",
+    "source": "src/retrieval_kb.py"
+  },
+  "src/retrieval_profiles.py": {
+    "release_sha256": "fc77a6ba06de42ca547b1a616a856d2479a31df6bc34f7540a89906687112404",
+    "sha256": "a43397ad4ed8d89f4c9a15f36a1db800c8b249dd8c0d6a904423f49409fb3478",
+    "source": "src/retrieval_profiles.py"
+  },
+  "training/checkpoint_training/2b_swift/distributed_embedding.py": {
+    "sha256": "1d0185b766663400544c0a07ebbcc7ef4e0beb1494d6b95f171bdf00e7fda806",
+    "source": "frozen:training/global128_epoch1_20261019/code/distributed_embedding.py"
+  },
+  "training/checkpoint_training/2b_swift/embedding_batch.py": {
+    "sha256": "41ba6c9e1163893f4b74c629c6d655858f4f91b40cdbe9bbb46796eed70d4bed",
+    "source": "frozen:training/global128_epoch1_20261019/code/embedding_batch.py"
+  },
+  "training/checkpoint_training/2b_swift/run_distributed_training.py": {
+    "release_sha256": "45731bcef262bf45826789960457c460866a9de567ec6d5d3e5d71a6cb96947d",
+    "sha256": "5cc4ad62390751777b6eea4f7d56dc08bbc364f2f0f4745ddc8ad518e7bd639b",
+    "source": "frozen:training/global128_epoch1_20261019/code/run_distributed_training.py"
+  },
+  "training/checkpoint_training/2b_swift/swift_distributed_embedding.py": {
+    "sha256": "e63c6ddf4e191691a55dfab1c266bf704a76a7809e0bcae3b1409f7749436498",
+    "source": "frozen:training/global128_epoch1_20261019/code/swift_distributed_embedding.py"
+  },
+  "training/checkpoint_training/2b_swift/swift_video_embedding.py": {
+    "sha256": "ebb9afbcd6ded762d43241c3b9469c775d99ba6a762e4825fc079d768ce2c2a2",
+    "source": "frozen:training/global128_epoch1_20261019/code/swift_video_embedding.py"
+  },
+  "training/checkpoint_training/2b_swift/video_sampling.py": {
+    "sha256": "7d383e544c7662308866f7595bd9c9bbeafb8a8248ccb9bf9377cb3c1c77f93b",
+    "source": "frozen:training/global128_epoch1_20261019/code/video_sampling.py"
+  },
+  "training/checkpoint_training/8b_swift/chunked_mlp.py": {
+    "sha256": "e57532079f6d62f5191881829efadb3338fee6e9515341c43d3d463ca1f3736d",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/chunked_mlp.py"
+  },
+  "training/checkpoint_training/8b_swift/distributed_embedding.py": {
+    "sha256": "1d0185b766663400544c0a07ebbcc7ef4e0beb1494d6b95f171bdf00e7fda806",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/distributed_embedding.py"
+  },
+  "training/checkpoint_training/8b_swift/embedding_batch.py": {
+    "sha256": "41ba6c9e1163893f4b74c629c6d655858f4f91b40cdbe9bbb46796eed70d4bed",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/embedding_batch.py"
+  },
+  "training/checkpoint_training/8b_swift/run_distributed_training.py": {
+    "release_sha256": "3acdddc0d15b37121723033fd8c8a213bd6eb26a263682a09b80320247eec971",
+    "sha256": "d07e9f1adde74a16bd340c6dbc8425389a6f942af9a85d256ec67b503aa62c06",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/run_distributed_training.py"
+  },
+  "training/checkpoint_training/8b_swift/swift_distributed_embedding.py": {
+    "sha256": "e63c6ddf4e191691a55dfab1c266bf704a76a7809e0bcae3b1409f7749436498",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/swift_distributed_embedding.py"
+  },
+  "training/checkpoint_training/8b_swift/swift_video_embedding.py": {
+    "sha256": "ebb9afbcd6ded762d43241c3b9469c775d99ba6a762e4825fc079d768ce2c2a2",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/swift_video_embedding.py"
+  },
+  "training/checkpoint_training/8b_swift/video_sampling.py": {
+    "sha256": "7d383e544c7662308866f7595bd9c9bbeafb8a8248ccb9bf9377cb3c1c77f93b",
+    "source": "frozen:training/qwen3vl8b_global128_epoch3_lr1e-5_20261104/code/video_sampling.py"
+  },
+  "training/retrieval_encoder.py": {
+    "sha256": "e512e6dc4d04022e0daa5b6962aafc8c572bb713b095d53d814ea8b9b47bf62f",
+    "source": "training/retrieval_encoder.py"
+  },
+  "wikivideoqa/judge/mllm_judge_nothinking4096.py": {
+    "sha256": "9cd19273092ab732dbcae2e4d14501e44dcf994101e0c6057e7b4da1c6f9827e",
+    "source": "mllm_judge_nothinking4096.py (frozen answer-judge campaign)"
+  },
+  "wikivideoqa/judge/original_judge.py": {
+    "sha256": "dfba858d6abc6b3534279c9dbb1aed6edff3e87e0eece4062d54998412a9aa8c",
+    "source": "original_judge.py (prompt function from the frozen answer-judge campaign)"
+  }
+}
