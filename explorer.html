@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WikiVideoQA Dataset Explorer | Videos, Questions and Evidence</title>
+  <meta name="description" content="Browse WikiVideoQA examples from the train, validation, and test splits. Watch Wikimedia Commons clips and reveal the answers and supporting Wikipedia evidence.">
+  <meta name="theme-color" content="#f4f3fa">
+  <link rel="canonical" href="https://aimagelab.github.io/WikiVideoQA/explorer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WikiVideoQA">
+  <meta property="og:title" content="WikiVideoQA Dataset Explorer | Videos, Questions and Evidence">
+  <meta property="og:description" content="Browse WikiVideoQA examples from the train, validation, and test splits. Watch Wikimedia Commons clips and reveal the answers and supporting Wikipedia evidence.">
+  <meta property="og:url" content="https://aimagelab.github.io/WikiVideoQA/explorer.html">
+  <meta property="og:image" content="https://aimagelab.github.io/WikiVideoQA/assets/dataset-overview.png">
+  <meta property="og:image:alt" content="WikiVideoQA examples featuring a sit spin, an axolotl, the Kyffhäuser Monument, and Cheetah Hunt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="explorer.css">
+  <script src="explorer.js" defer></script>
+</head>
+<body class="explorer-site">
+  <a class="skip-link" href="#explorer">Skip to explorer</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="./">
+        <img src="assets/logo.png" alt="" width="38" height="23">
+        <span>WikiVideoQA</span>
+      </a>
+      <nav aria-label="Project links">
+        <a href="./">← Project page</a>
+        <a href="https://arxiv.org/abs/2612.04507">arXiv ↗</a>
+        <a href="https://huggingface.co/datasets/aimagelab/WikiVideoQA">Hugging Face ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell explorer-page" id="explorer" data-split="train">
+    <header class="explorer-hero">
+      <div>
+        <h1>Dataset explorer</h1>
+        <p>Browse examples across the train, validation, and test splits. Watch a Wikimedia Commons clip, try the question, and reveal the answer and its Wikipedia evidence.</p>
+      </div>
+      <a class="button button-secondary" id="explorer-full" href="https://huggingface.co/datasets/aimagelab/WikiVideoQA/viewer">Browse the full dataset ↗</a>
+    </header>
+    <noscript><p class="explorer-status">Enable JavaScript to explore examples here, or open the full dataset above.</p></noscript>
+    <p class="explorer-status" id="explorer-status" role="status" hidden></p>
+
+    <div id="explorer-panel" hidden>
+      <div class="explorer-toolbar">
+        <div class="explorer-splits" role="group" aria-label="Dataset split">
+          <button type="button" data-split="train" aria-pressed="true">Train</button>
+          <button type="button" data-split="validation" aria-pressed="false">Validation</button>
+          <button type="button" data-split="test" aria-pressed="false">Test</button>
+        </div>
+        <p id="explorer-split-count"></p>
+      </div>
+
+      <div class="explorer-grid">
+        <section class="explorer-box explorer-sidebar" aria-labelledby="explorer-sidebar-title">
+          <h2 id="explorer-sidebar-title">Featured entities</h2>
+          <div class="explorer-entities" id="explorer-entities" role="group" aria-label="Featured entities"></div>
+        </section>
+
+        <figure class="explorer-box explorer-media">
+          <div class="explorer-media-heading">
+            <h2 id="explorer-entity-title"></h2>
+            <span id="explorer-clip-count"></span>
+          </div>
+          <div class="explorer-screen">
+            <video id="explorer-video" controls playsinline preload="metadata" aria-label="Question video" hidden></video>
+            <img id="explorer-image" alt="Media for this question" hidden>
+            <p id="explorer-media-status" role="status" hidden>Playback unavailable here. Open the source below.</p>
+          </div>
+          <figcaption class="explorer-media-links">
+            <a id="explorer-source" target="_blank" rel="noopener">Source and credits ↗</a>
+            <a id="explorer-reference" target="_blank" rel="noopener" hidden>Reference image ↗</a>
+          </figcaption>
+        </figure>
+
+        <section class="explorer-box explorer-qa" aria-labelledby="explorer-question-title">
+          <div class="explorer-qa-heading">
+            <h2 id="explorer-question-title">Question</h2>
+            <div class="explorer-meta">
+              <a id="explorer-qid" target="_blank" rel="noopener" aria-label="Wikidata entity"></a>
+              <span id="explorer-difficulty"></span>
+            </div>
+          </div>
+          <p class="explorer-question" id="explorer-question" aria-live="polite"></p>
+          <div class="explorer-pagination" role="group" aria-label="Browse questions">
+            <button type="button" id="explorer-previous">← Previous</button>
+            <span id="explorer-count"></span>
+            <button type="button" id="explorer-next">Next →</button>
+          </div>
+          <details class="explorer-answer" id="explorer-answer">
+            <summary><span class="reveal">Show answer and evidence</span><span class="conceal">Hide answer and evidence</span></summary>
+            <dl class="explorer-annotations">
+              <div><dt>Answer</dt><dd id="explorer-answer-text"></dd></div>
+              <div><dt>Wikipedia evidence</dt><dd id="explorer-evidence"></dd></div>
+            </dl>
+          </details>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>WikiVideoQA</span>
+      <a href="./">Project page</a>
+      <a href="https://github.com/aimagelab/WikiVideoQA">Code</a>
+      <a href="https://huggingface.co/datasets/aimagelab/WikiVideoQA/viewer">Hugging Face viewer</a>
+    </div>
+  </footer>
+</body>
+</html>

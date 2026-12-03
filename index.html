@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WikiVideoQA | Linking Videos to Encyclopedic Knowledge</title>
+  <meta name="description" content="WikiVideoQA is a knowledge-based video question answering dataset with 108,541 questions over 13,104 Wikimedia Commons videos and evidence from Wikipedia.">
+  <meta name="theme-color" content="#f5f6fa">
+  <link rel="canonical" href="https://aimagelab.github.io/WikiVideoQA/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WikiVideoQA">
+  <meta property="og:title" content="WikiVideoQA | Linking Videos to Encyclopedic Knowledge">
+  <meta property="og:description" content="WikiVideoQA is a knowledge-based video question answering dataset with 108,541 questions over 13,104 Wikimedia Commons videos and evidence from Wikipedia.">
+  <meta property="og:url" content="https://aimagelab.github.io/WikiVideoQA/">
+  <meta property="og:image" content="https://aimagelab.github.io/WikiVideoQA/assets/dataset-overview.png">
+  <meta property="og:image:alt" content="WikiVideoQA examples featuring a sit spin, an axolotl, the Kyffhäuser Monument, and Cheetah Hunt.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "WikiVideoQA",
+      "description": "WikiVideoQA is a research dataset for knowledge-based video question answering. It contains 108,541 question–answer pairs across 13,104 Wikimedia Commons videos. A model must recognize what the question refers to in the clip, then retrieve the Wikipedia evidence it needs to answer.",
+      "url": "https://aimagelab.github.io/WikiVideoQA/",
+      "sameAs": "https://huggingface.co/datasets/aimagelab/WikiVideoQA",
+      "citation": {
+        "@type": "ScholarlyArticle",
+        "name": "WikiVideoQA: Linking Videos to Encyclopedic Knowledge",
+        "url": "https://arxiv.org/abs/2612.04507"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "video question answering",
+        "Wikipedia evidence",
+        "multimodal retrieval"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="brand" href="#main">
+        <img src="assets/logo.png" alt="" width="38" height="23">
+        <span>WikiVideoQA</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#task">Task</a>
+        <a href="#dataset">Dataset</a>
+        <a href="explorer.html">Explorer</a>
+        <a href="#results">Results</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="shell hero-content">
+        <h1 id="title">WikiVideoQA</h1>
+        <p class="hero-subtitle">Linking Videos to Encyclopedic Knowledge</p>
+        <p class="hero-intro">WikiVideoQA is a dataset for knowledge-based video question answering (<strong>KB-VideoQA</strong>). Models must spot the relevant entity, even when it appears only briefly, and retrieve the Wikipedia evidence needed to answer.</p>
+        <ul class="authors" aria-label="Authors">
+          <li>Marco Morini<sup>1,*</sup></li>
+          <li>Tobia Poppi<sup>1,2,*</sup></li>
+          <li>Sara Sarto<sup>1</sup></li>
+          <li>Florian Schiffers<sup>3</sup></li>
+          <li>Rita Cucchiara<sup>1</sup></li>
+          <li>Marcella Cornia<sup>1</sup></li>
+          <li>Lorenzo Baraldi<sup>1</sup></li>
+        </ul>
+        <p class="affiliations"><sup>1</sup> University of Modena and Reggio Emilia · <sup>2</sup> University of Pisa · <sup>3</sup> Amazon Prime Video</p>
+        <p class="contribution">* Equal contribution</p>
+        <div class="resource-links" aria-label="Project resources">
+          <a class="button button-arxiv" aria-label="Read the paper on arXiv" href="https://arxiv.org/abs/2612.04507">
+            <img class="resource-icon resource-icon-arxiv" src="assets/arxiv-logo.svg" width="42" height="20" alt="">
+            <span>Read the paper</span>
+          </a>
+          <a class="button button-github" href="https://github.com/aimagelab/WikiVideoQA">
+            <img class="resource-icon resource-icon-github" src="assets/github-mark.svg" width="18" height="18" alt="">
+            <span>GitHub code</span>
+          </a>
+          <a class="button button-explorer" href="explorer.html">
+            <svg class="resource-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="7" height="7" rx="1.2"/>
+              <rect x="14" y="3" width="7" height="7" rx="1.2"/>
+              <rect x="3" y="14" width="7" height="7" rx="1.2"/>
+              <rect x="14" y="14" width="7" height="7" rx="1.2"/>
+            </svg>
+            <span>Explore examples</span>
+          </a>
+          <a class="button button-hugging-face" href="https://huggingface.co/datasets/aimagelab/WikiVideoQA">
+            <img class="resource-icon" src="assets/hugging-face-mark.svg" width="18" height="18" alt="">
+            <span>Hugging Face dataset</span>
+          </a>
+        </div>
+      </div>
+
+      <figure class="shell hero-figure">
+        <a class="image-link hero-image" href="assets/dataset-overview.png" aria-label="Open the full-size dataset overview">
+          <img src="assets/dataset-overview.png" width="2768" height="1020" fetchpriority="high"
+               alt="Examples from WikiVideoQA on a sit spin, an axolotl, the Kyffhäuser Monument and Cheetah Hunt, with dataset statistics and retrieval results.">
+        </a>
+        <figcaption>Examples, entity categories, and selected results from the paper.</figcaption>
+      </figure>
+    </section>
+
+    <section class="shell about-section" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About WikiVideoQA</h2>
+      <div class="about-copy">
+        <p>WikiVideoQA is a research dataset for knowledge-based video question answering. It contains 108,541 question–answer pairs across 13,104 Wikimedia Commons videos. A model must recognize what the question refers to in the clip, then retrieve the Wikipedia evidence it needs to answer.</p>
+        <p>Each question comes with a reference answer, a Wikidata entity ID, and a supporting passage. Browse examples across the video-disjoint train, validation, and test splits in the <a href="explorer.html">dataset explorer</a>. The <a href="https://huggingface.co/datasets/aimagelab/WikiVideoQA">Hugging Face release</a> hosts the full dataset, and the <a href="https://github.com/aimagelab/WikiVideoQA">GitHub repository</a> provides code for training, indexing, and answering questions with retrieval.</p>
+      </div>
+    </section>
+
+    <section class="shell section task-layout" id="task" aria-labelledby="task-title">
+      <div class="section-text">
+        <h2 id="task-title">Find the entity.<br>Retrieve the evidence.</h2>
+        <p>In a video, the relevant entity may appear briefly, from an unfamiliar viewpoint, or in motion. WikiVideoQA asks models to identify it from visual evidence and use an external knowledge base to answer a specific question.</p>
+        <p>Each question is linked to a target Wikidata entity and its reference Wikipedia page. Retrieval is evaluated by whether the correct page appears in the top results. Answer accuracy is measured separately.</p>
+      </div>
+      <figure class="figure-panel">
+        <a class="image-link" href="assets/task-overview.png" aria-label="Open the full-size task diagram">
+          <img src="assets/task-overview.png" width="1824" height="916" loading="lazy" decoding="async"
+               alt="A question about shiitake mushrooms illustrates how retrieving a Wikipedia passage helps the model answer vitamin D2.">
+        </a>
+        <figcaption>Wikipedia passages provide evidence for answers beyond what is visible in the clip.</figcaption>
+      </figure>
+    </section>
+
+    <section class="dataset-section" id="dataset" aria-labelledby="dataset-title">
+      <div class="shell section">
+        <div class="dataset-heading">
+          <div class="section-text">
+            <h2 id="dataset-title">The dataset</h2>
+            <p>WikiVideoQA pairs Wikimedia Commons videos with encyclopedic questions. The two nested knowledge bases contain about 200k and 2M Wikipedia pages.</p>
+          </div>
+          <dl class="dataset-stats">
+            <div><dt>Questions</dt><dd>108,541</dd></div>
+            <div><dt>Videos</dt><dd>13,104</dd></div>
+            <div><dt>Entities</dt><dd>10,678</dd></div>
+          </dl>
+        </div>
+        <div class="dataset-layout">
+          <div>
+            <h3>Dataset splits</h3>
+            <table>
+              <thead>
+                <tr><th scope="col">Split</th><th scope="col">QA pairs</th><th scope="col">Videos</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Train</th><td>86,779</td><td>10,032</td></tr>
+                <tr><th scope="row">Validation</th><td>10,886</td><td>1,540</td></tr>
+                <tr><th scope="row">Test</th><td>10,876</td><td>1,532</td></tr>
+              </tbody>
+            </table>
+            <p class="table-note">Splits are disjoint by video. An entity can appear in multiple splits through different clips.</p>
+          </div>
+          <figure class="figure-panel pipeline-panel">
+            <a class="image-link" href="assets/construction-pipeline.png" aria-label="Open the full-size construction pipeline">
+              <img src="assets/construction-pipeline.png" width="2391" height="788" loading="lazy" decoding="async"
+                   alt="Dataset construction from Wikimedia Commons videos through entity alignment, video difficulty labeling and evidence-grounded question generation.">
+            </a>
+            <figcaption>Dataset construction pipeline.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section" id="explorer" aria-labelledby="explorer-title">
+      <div class="explorer-callout">
+        <div class="section-text">
+          <h2 id="explorer-title">Explore the dataset</h2>
+          <p>Start with the Sit Spin from the teaser, or browse animals, plants, monuments and more across the three splits.</p>
+        </div>
+        <a class="button button-primary" href="explorer.html">Open the dataset explorer →</a>
+      </div>
+    </section>
+
+    <section class="shell section results-section" id="results" aria-labelledby="results-title">
+      <div class="results-intro">
+        <div class="section-text">
+          <h2 id="results-title">What retrieval changes</h2>
+          <p>With the 200k knowledge base, the top three retrieved pages substantially improve Qwen3.5-9B’s answer accuracy. The ablations below use the 2M knowledge base to examine retrieval depth, frame count, and visual-token budgets.</p>
+          <p><a href="#benchmark-results">See all model results</a></p>
+        </div>
+        <dl class="accuracy" aria-label="Qwen3.5-9B test accuracy on the 200k knowledge base">
+          <div><dt>No retrieval</dt><dd>27.4%</dd></div>
+          <div><dt>With retrieval</dt><dd>52.9%</dd></div>
+        </dl>
+      </div>
+      <div class="results-grid">
+        <figure class="figure-panel">
+          <a class="image-link" href="assets/retrieval-depth.png" aria-label="Open the full-size retrieval depth chart">
+            <img src="assets/retrieval-depth.png" width="473" height="403" loading="lazy" decoding="async"
+                 alt="Answer accuracy by number of retrieved documents for Qwen3.5-9B and Qwen3-VL-8B on Base and Hard videos.">
+          </a>
+          <figcaption><strong>Retrieved documents</strong>Answer accuracy as the number of retrieved pages grows.</figcaption>
+        </figure>
+        <figure class="figure-panel">
+          <a class="image-link" href="assets/input-frames.png" aria-label="Open the full-size input frame chart">
+            <img src="assets/input-frames.png" width="473" height="403" loading="lazy" decoding="async"
+                 alt="Recall at three by input frame count for fine-tuned 2B and 8B retrievers on Base and Hard videos.">
+          </a>
+          <figcaption><strong>Input frames</strong>Recall@3 for fine-tuned 2B and 8B retrievers.</figcaption>
+        </figure>
+        <figure class="figure-panel">
+          <a class="image-link" href="assets/visual-token-budget.png" aria-label="Open the full-size visual-token budget chart">
+            <img src="assets/visual-token-budget.png" width="473" height="403" loading="lazy" decoding="async"
+                 alt="Recall at three by input frame count at visual-token budgets of 2k, 4k and 8k on Base and Hard videos.">
+          </a>
+          <figcaption><strong>Visual-token budget</strong>Recall@3 under 2k, 4k and 8k visual-token budgets.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="shell section benchmark-section" id="benchmark-results" aria-labelledby="benchmark-title">
+      <div class="section-text">
+        <h2 id="benchmark-title">Model results</h2>
+        <p>Retrieval-augmented models receive the top three Wikipedia pages from the fine-tuned Qwen3-VL-Embedding-8B retriever. Runs without retrieval use the same scores in both knowledge-base columns.</p>
+      </div>
+      <div class="benchmark-scroll" role="region" aria-label="Answer accuracy (%) by model and video difficulty" tabindex="0">
+        <table class="benchmark-table">
+          <caption>Answer accuracy (%) by model and video difficulty</caption>
+          <colgroup span="2"></colgroup>
+          <colgroup span="3"></colgroup>
+          <colgroup span="3"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Model</th>
+              <th scope="col" rowspan="2">Retrieval</th>
+              <th scope="colgroup" colspan="3">200k knowledge base</th>
+              <th scope="colgroup" colspan="3">2M knowledge base</th>
+            </tr>
+            <tr><th scope="col">All</th><th scope="col">Base</th><th scope="col">Hard</th><th scope="col">All</th><th scope="col">Base</th><th scope="col">Hard</th></tr>
+          </thead>
+          <tbody>
+            <tr class="benchmark-group"><th colspan="8" scope="rowgroup">Proprietary and large-scale reference models</th></tr>
+            <tr><th scope="row">GLM-4.6V-106B</th><td>No</td><td>41.1</td><td>42.3</td><td>38.1</td><td>41.1</td><td>42.3</td><td>38.1</td></tr>
+            <tr><th scope="row">Qwen3.5-122B-A10B</th><td>No</td><td>38.5</td><td>38.8</td><td>37.8</td><td>38.5</td><td>38.8</td><td>37.8</td></tr>
+            <tr><th scope="row">Qwen3-VL-235B-A22B</th><td>No</td><td>38.1</td><td>39.5</td><td>34.7</td><td>38.1</td><td>39.5</td><td>34.7</td></tr>
+            <tr><th scope="row">InternVL3.5-241B-A28B</th><td>No</td><td>31.3</td><td>31.6</td><td>30.3</td><td>31.3</td><td>31.6</td><td>30.3</td></tr>
+            <tr><th scope="row">Qwen3.5-397B-A17B</th><td>No</td><td>45.4</td><td>45.3</td><td>45.7</td><td>45.4</td><td>45.3</td><td>45.7</td></tr>
+            <tr><th scope="row">Kimi K3</th><td>No</td><td>56.4</td><td>55.9</td><td>57.7</td><td>56.4</td><td>55.9</td><td>57.7</td></tr>
+            <tr><th scope="row">Claude Sonnet 4.6</th><td>No</td><td>51.1</td><td>51.9</td><td>49.0</td><td>51.1</td><td>51.9</td><td>49.0</td></tr>
+            <tr><th scope="row">Claude Opus 4.6</th><td>No</td><td>52.4</td><td>51.3</td><td>55.1</td><td>52.4</td><td>51.3</td><td>55.1</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="benchmark-group"><th colspan="8" scope="rowgroup">Medium-scale models without retrieval</th></tr>
+            <tr><th scope="row">VideoLLaMA3-7B</th><td>No</td><td>17.5</td><td>18.1</td><td>15.9</td><td>17.5</td><td>18.1</td><td>15.9</td></tr>
+            <tr><th scope="row">Qwen2.5-VL-7B</th><td>No</td><td>22.1</td><td>22.7</td><td>20.7</td><td>22.1</td><td>22.7</td><td>20.7</td></tr>
+            <tr><th scope="row">InternVL3.5-8B</th><td>No</td><td>19.8</td><td>20.6</td><td>17.7</td><td>19.8</td><td>20.6</td><td>17.7</td></tr>
+            <tr><th scope="row">Qwen3-VL-8B</th><td>No</td><td>26.5</td><td>27.3</td><td>24.4</td><td>26.5</td><td>27.3</td><td>24.4</td></tr>
+            <tr><th scope="row">GLM-4.6V-9B Flash</th><td>No</td><td>27.5</td><td>28.1</td><td>26.1</td><td>27.5</td><td>28.1</td><td>26.1</td></tr>
+            <tr><th scope="row">Qwen3.5-9B</th><td>No</td><td>27.4</td><td>28.0</td><td>25.7</td><td>27.4</td><td>28.0</td><td>25.7</td></tr>
+            <tr><th scope="row">Gemma 4-12B</th><td>No</td><td>20.6</td><td>21.6</td><td>18.1</td><td>20.6</td><td>21.6</td><td>18.1</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="benchmark-group"><th colspan="8" scope="rowgroup">Medium-scale models with retrieval</th></tr>
+            <tr><th scope="row">VideoLLaMA3-7B</th><td>Yes</td><td>25.9</td><td>25.9</td><td>26.0</td><td>21.2</td><td>21.1</td><td>21.7</td></tr>
+            <tr><th scope="row">Qwen2.5-VL-7B</th><td>Yes</td><td>43.9</td><td>44.1</td><td>43.3</td><td>36.5</td><td>36.6</td><td>36.5</td></tr>
+            <tr><th scope="row">InternVL3.5-8B</th><td>Yes</td><td>47.5</td><td>47.9</td><td>46.7</td><td>39.9</td><td>40.2</td><td>39.2</td></tr>
+            <tr><th scope="row">Qwen3-VL-8B</th><td>Yes</td><td>50.7</td><td>51.1</td><td>49.9</td><td>43.0</td><td>43.2</td><td>42.6</td></tr>
+            <tr><th scope="row">GLM-4.6V-9B Flash</th><td>Yes</td><td>50.4</td><td>50.3</td><td>50.7</td><td>42.4</td><td>42.3</td><td>42.7</td></tr>
+            <tr><th scope="row">Qwen3.5-9B</th><td>Yes</td><td><strong>52.9</strong></td><td><strong>52.9</strong></td><td><strong>52.7</strong></td><td><strong>46.0</strong></td><td><strong>45.7</strong></td><td><strong>46.7</strong></td></tr>
+            <tr><th scope="row">Gemma 4-12B</th><td>Yes</td><td>49.8</td><td>50.0</td><td>49.3</td><td>41.7</td><td>41.8</td><td>41.5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <details class="benchmark-details">
+        <summary>Retriever results (Table 3)</summary>
+      <div class="benchmark-scroll" role="region" aria-label="Reference-page recall (%) by retriever and video difficulty" tabindex="0">
+        <table class="benchmark-table">
+          <caption>Reference-page recall (%) by retriever and video difficulty</caption>
+          <colgroup span="2"></colgroup>
+          <colgroup span="7"></colgroup>
+          <colgroup span="7"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Retriever</th>
+              <th scope="col" rowspan="2">Fine-tuned</th>
+              <th scope="colgroup" colspan="7">200k knowledge base</th>
+              <th scope="colgroup" colspan="7">2M knowledge base</th>
+            </tr>
+            <tr><th scope="col">All R@1</th><th scope="col">All R@3</th><th scope="col">All R@5</th><th scope="col">All R@10</th><th scope="col">All R@20</th><th scope="col">Base R@3</th><th scope="col">Hard R@3</th><th scope="col">All R@1</th><th scope="col">All R@3</th><th scope="col">All R@5</th><th scope="col">All R@10</th><th scope="col">All R@20</th><th scope="col">Base R@3</th><th scope="col">Hard R@3</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">EVA-CLIP-8B</th><td>No</td><td>14.1</td><td>23.2</td><td>27.6</td><td>35.0</td><td>41.3</td><td>24.4</td><td>20.0</td><td>6.0</td><td>11.3</td><td>14.1</td><td>18.2</td><td>23.5</td><td>12.1</td><td>9.4</td></tr>
+            <tr><th scope="row">InternVideo2-6B</th><td>No</td><td>3.5</td><td>7.4</td><td>10.5</td><td>15.2</td><td>21.6</td><td>6.7</td><td>8.9</td><td>1.4</td><td>3.1</td><td>4.4</td><td>6.6</td><td>9.3</td><td>3.0</td><td>3.5</td></tr>
+            <tr><th scope="row">Qwen3-VL-Embedding-2B</th><td>No</td><td>16.1</td><td>27.1</td><td>32.7</td><td>40.0</td><td>46.8</td><td>25.9</td><td>30.0</td><td>9.4</td><td>17.5</td><td>22.1</td><td>27.5</td><td>35.3</td><td>17.5</td><td>17.6</td></tr>
+            <tr><th scope="row">Qwen3-VL-Embedding-2B</th><td>Yes</td><td>21.8</td><td>35.2</td><td>40.4</td><td>49.5</td><td>58.0</td><td>35.3</td><td>34.8</td><td>14.2</td><td>23.8</td><td>28.6</td><td>35.0</td><td>41.8</td><td>23.9</td><td>23.5</td></tr>
+            <tr><th scope="row">Qwen3-VL-Embedding-8B</th><td>No</td><td>25.3</td><td>38.2</td><td>44.5</td><td>51.8</td><td>57.6</td><td>36.5</td><td>42.4</td><td>18.8</td><td>28.9</td><td>33.8</td><td>39.8</td><td>46.5</td><td>27.6</td><td>32.1</td></tr>
+            <tr><th scope="row">Qwen3-VL-Embedding-8B</th><td>Yes</td><td><strong>28.5</strong></td><td><strong>42.7</strong></td><td><strong>48.8</strong></td><td><strong>56.9</strong></td><td><strong>64.4</strong></td><td><strong>42.0</strong></td><td><strong>44.7</strong></td><td><strong>19.6</strong></td><td><strong>31.6</strong></td><td><strong>37.6</strong></td><td><strong>44.6</strong></td><td><strong>50.7</strong></td><td><strong>30.3</strong></td><td><strong>34.7</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      </details>
+      <details class="benchmark-details">
+        <summary>Retrieval strategy ablation (Table 5)</summary>
+        <p class="table-note">Answer accuracy uses Qwen3.5-9B. The oracle receives the reference page and has ideal retrieval recall.</p>
+      <div class="benchmark-scroll" role="region" aria-label="Answer accuracy and reference-page recall (%) by retrieval strategy" tabindex="0">
+        <table class="benchmark-table">
+          <caption>Answer accuracy and reference-page recall (%) by retrieval strategy</caption>
+          <colgroup span="3"></colgroup>
+          <colgroup span="6"></colgroup>
+          <colgroup span="6"></colgroup>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Strategy</th>
+              <th scope="col" rowspan="2">Frames</th>
+              <th scope="col" rowspan="2">Fine-tuned</th>
+              <th scope="colgroup" colspan="6">200k knowledge base</th>
+              <th scope="colgroup" colspan="6">2M knowledge base</th>
+            </tr>
+            <tr><th scope="col">Acc. All</th><th scope="col">Acc. Base</th><th scope="col">Acc. Hard</th><th scope="col">R@3 All</th><th scope="col">R@3 Base</th><th scope="col">R@3 Hard</th><th scope="col">Acc. All</th><th scope="col">Acc. Base</th><th scope="col">Acc. Hard</th><th scope="col">R@3 All</th><th scope="col">R@3 Base</th><th scope="col">R@3 Hard</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">No Retrieval</th><td><span aria-label="Not applicable">—</span></td><td><span aria-label="Not applicable">—</span></td><td>27.4</td><td>28.0</td><td>25.7</td><td><span aria-label="Not applicable">—</span></td><td><span aria-label="Not applicable">—</span></td><td><span aria-label="Not applicable">—</span></td><td>27.4</td><td>28.0</td><td>25.7</td><td><span aria-label="Not applicable">—</span></td><td><span aria-label="Not applicable">—</span></td><td><span aria-label="Not applicable">—</span></td></tr>
+            <tr><th scope="row">Oracle Page</th><td><span aria-label="Not applicable">—</span></td><td><span aria-label="Not applicable">—</span></td><td>97.9</td><td>97.9</td><td>97.7</td><td>100.0</td><td>100.0</td><td>100.0</td><td>97.9</td><td>97.9</td><td>97.7</td><td>100.0</td><td>100.0</td><td>100.0</td></tr>
+            <tr><th scope="row">Question Only</th><td>0</td><td>No</td><td>34.5</td><td>35.3</td><td>32.4</td><td>17.4</td><td>17.8</td><td>16.7</td><td>30.8</td><td>31.6</td><td>28.9</td><td>8.1</td><td>8.3</td><td>7.7</td></tr>
+            <tr><th scope="row">Uniform Frames</th><td>16</td><td>No</td><td>49.9</td><td>49.2</td><td>52.1</td><td>38.2</td><td>36.5</td><td>42.4</td><td>44.0</td><td>43.3</td><td>45.6</td><td>28.9</td><td>27.6</td><td>32.1</td></tr>
+            <tr><th scope="row">Question + Uniform Frames</th><td>16</td><td>No</td><td>40.3</td><td>41.0</td><td>38.8</td><td>24.8</td><td>24.8</td><td>24.8</td><td>35.4</td><td>35.8</td><td>34.3</td><td>13.5</td><td>13.6</td><td>13.2</td></tr>
+            <tr><th scope="row">Middle Frame</th><td>1</td><td>No</td><td>44.7</td><td>47.1</td><td>38.5</td><td>30.3</td><td>32.7</td><td>24.2</td><td>39.7</td><td>42.0</td><td>34.0</td><td>22.6</td><td>25.0</td><td>16.8</td></tr>
+            <tr><th scope="row">Question-Relevant Frame (SigLIP)</th><td>1</td><td>No</td><td>46.2</td><td>47.8</td><td>42.3</td><td>32.7</td><td>34.2</td><td>28.9</td><td>40.4</td><td>41.5</td><td>37.7</td><td>24.2</td><td>25.4</td><td>21.1</td></tr>
+            <tr><th scope="row">Uniform Frames</th><td>16</td><td>Yes</td><td>52.9</td><td>52.9</td><td>52.7</td><td>42.7</td><td>42.0</td><td>44.7</td><td>46.0</td><td>45.7</td><td>46.7</td><td>31.6</td><td>30.3</td><td>34.7</td></tr>
+            <tr><th scope="row">Keyframe Selection (AKS)</th><td>16</td><td>Yes</td><td><strong>55.5</strong></td><td><strong>54.4</strong></td><td><strong>58.2</strong></td><td><strong>45.2</strong></td><td><strong>43.2</strong></td><td><strong>50.1</strong></td><td><strong>47.6</strong></td><td><strong>46.8</strong></td><td><strong>49.4</strong></td><td><strong>33.0</strong></td><td><strong>31.1</strong></td><td><strong>37.6</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-layout">
+      <span>WikiVideoQA</span>
+      <a href="https://github.com/aimagelab/WikiVideoQA">GitHub</a>
+      <a href="https://huggingface.co/datasets/aimagelab/WikiVideoQA">Hugging Face</a>
+    </div>
+  </footer>
+</body>
+</html>
